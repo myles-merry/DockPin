@@ -10,6 +10,7 @@ A tiny macOS menu bar app that pins the Dock to the display *you* choose and sto
 ![Swift](https://img.shields.io/badge/Swift-5-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![Size](https://img.shields.io/badge/source-1%20file-6E56CF?style=for-the-badge)
 ![No Xcode](https://img.shields.io/badge/Xcode-not%20required-2EA043?style=for-the-badge)
+![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)
 
 </div>
 
@@ -132,6 +133,10 @@ DockPin/
 - [ ] Per-display guard size
 - [ ] Global hotkey to toggle
 - [ ] Notarised release build
+
+## 📄 Licence
+
+MIT. Do what you like with it. See [LICENSE](LICENSE).
 
 ---
 
